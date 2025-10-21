@@ -1,0 +1,12 @@
+{
+  "name": "project_backend",
+  "version": "1.0.0",
+  "description": "backend with ujjawal",
+  "license": "ISC",
+  "author": "ujjawal",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "javascript,backend"
+  }
+}
